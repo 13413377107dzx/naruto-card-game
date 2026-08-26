@@ -1,0 +1,12 @@
+node_modules/
+*.db
+*.db-wal
+*.db-shm
+.data/
+.env
+dist/
+.nyc_output/
+coverage/
+*.log
+.DS_Store
+Thumbs.db

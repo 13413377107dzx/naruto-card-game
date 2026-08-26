@@ -1,0 +1,10 @@
+node_modules/
+naruto_app.db
+*.db
+*.db-wal
+*.db-shm
+.data/
+.env
+.git/
+Dockerfile
+.dockerignore

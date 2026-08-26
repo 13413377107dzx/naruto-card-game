@@ -1,0 +1,13 @@
+{
+  "install": "npm install",
+  "start": "node server.js",
+  "watch": {
+    "ignore": [
+      "*.db",
+      "*.db-wal",
+      "*.db-shm",
+      ".data/",
+      "node_modules/"
+    ]
+  }
+}
